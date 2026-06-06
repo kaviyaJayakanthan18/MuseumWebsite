@@ -1,0 +1,327 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    background:#121513;
+    padding:20px;
+}
+
+/* Container */
+
+.container{
+    width:95%;
+    margin:auto;
+}
+
+/* Navbar */
+
+nav{
+    border:1px solid #b6ab8a;
+    border-radius:50px;
+
+    padding:8px;
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+    margin-bottom:20px;
+}
+
+nav button{
+    padding:12px 25px;
+
+    border:1px solid #9b9277;
+
+    background:transparent;
+
+    color:#d8cfbd;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.active-dark{
+    background:#343124;
+}
+
+.active-light{
+    background:#d8cfbd;
+    color:#111;
+}
+
+.contact{
+    margin-left:auto;
+}
+
+nav button:hover{
+    transform:scale(1.08);
+    background:#d8cfbd;
+    color:black;
+}
+
+/* Main Grid */
+
+main{
+    display:grid;
+    grid-template-columns:40% 58%;
+    gap:20px;
+}
+
+/* Shared Card Styles */
+
+.left-card,
+.top-card,
+.portrait-card,
+.text-card{
+    border-radius:30px;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.left-card:hover,
+.top-card:hover,
+.portrait-card:hover,
+.text-card:hover{
+    transform:translateY(-10px);
+}
+
+.tag{
+    display:inline-block;
+
+    border:1px solid #666;
+
+    border-radius:20px;
+
+    padding:5px 15px;
+
+    font-size:13px;
+}
+
+/* Left Card */
+
+.left-card{
+    background:#ece4d5;
+    padding:20px;
+}
+
+.left-card h1{
+    margin:20px 0;
+    text-decoration:underline;
+}
+
+.left-card img{
+    width:100%;
+    border-radius:20px;
+}
+
+/* Right Section */
+
+.right-section{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* Top Card */
+
+.top-card{
+    background:#b6b095;
+
+    padding:20px;
+
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.top-card img{
+    width:45%;
+    border-radius:20px;
+    object-fit:cover;
+}
+
+.content{
+    flex:1;
+}
+
+.content h2{
+    margin:15px 0;
+    text-decoration:underline;
+}
+
+.content p{
+    line-height:1.6;
+}
+
+/* Bottom Grid */
+
+.bottom-cards{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+/* Portrait Card */
+
+.portrait-card{
+    background:#b2876f;
+}
+
+.portrait-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.portrait-card h1{
+    font-size:50px;
+}
+
+.portrait-card p{
+    line-height:1.5;
+}
+
+.title-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.dots{
+    display:flex;
+    gap:5px;
+}
+
+.dots span{
+    width:15px;
+    height:15px;
+    background:#3a2617;
+    border-radius:50%;
+}
+
+.portrait-card p{
+    padding:0 20px;
+}
+
+/* Vintage Painting */
+
+.text-card{
+    background:#ddd2be;
+    padding:20px;
+}
+
+.profile-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.profile-header img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.text-card h2{
+    margin:25px 0;
+    font-size:45px;
+}
+
+.text-card p{
+    line-height:1.6;
+}
+
+.details{
+    margin-top:20px;
+
+    border-top:2px solid #444;
+    border-bottom:2px solid #444;
+
+    padding:10px 0;
+
+    display:flex;
+    justify-content:space-between;
+}
+
+/* Footer */
+
+.footer{
+    margin-top:20px;
+
+    border-top:1px solid rgba(0,0,0,.3);
+
+    padding:20px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+img{
+    transition:.4s;
+}
+
+.left-card:hover img,
+.top-card:hover img,
+.portrait-card:hover img{
+    transform:scale(1.05);
+}
+
+/* Tablet */
+
+@media(max-width:992px){
+
+main{
+    grid-template-columns:1fr;
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+body{
+    padding:10px;
+}
+
+nav{
+    flex-wrap:wrap;
+}
+
+.contact{
+    margin-left:0;
+}
+
+.top-card{
+    flex-direction:column;
+}
+
+.top-card img{
+    width:100%;
+}
+
+.bottom-cards{
+    grid-template-columns:1fr;
+}
+
+.left-card h1{
+    font-size:28px;
+}
+
+.portrait-card h1,
+.text-card h2{
+    font-size:32px;
+}
+
+}
